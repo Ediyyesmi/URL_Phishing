@@ -1,0 +1,13 @@
+# Gradio otomatik dosyalari
+.gradio/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# Sistem
+.DS_Store
+Thumbs.db
